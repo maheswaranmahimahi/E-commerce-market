@@ -1,5 +1,8 @@
 # LocalMart – Local Store E-commerce Platform
 
+## platform 
+codtech intern
+
 ## Project Overview
 LocalMart is a full-stack e-commerce web application that allows customers to browse local store products, search and filter products, add items to a shopping cart, and place orders online.
 
