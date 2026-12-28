@@ -1,6 +1,6 @@
 # LocalMart – Local Store E-commerce Platform
 
-## platform 
+## Platform 
 codtech intern
 
 ## Project Overview
